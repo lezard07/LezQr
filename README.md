@@ -1,4 +1,4 @@
-# LezQr
+# LezQr V1.0
 
 Stream audio from FL Studio to a phone over your local Wi-Fi network.
 
