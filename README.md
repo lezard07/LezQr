@@ -58,6 +58,11 @@ If downloading from GitHub Releases, download and extract the archive containing
 
 LezQr serves the page and audio over your local network. It has no account or cloud upload. The local server has no login or encryption, so use it on a trusted private Wi-Fi network.
 
+## Preview
+
+<img width="434" height="649" alt="image" src="https://github.com/user-attachments/assets/afaddee1-d0d5-4b92-a5cc-2bd4ae2dec00" />
+<img width="591" height="1280" alt="image" src="https://github.com/user-attachments/assets/2046bb59-328f-4c44-9873-7d964bbd8d45" />
+
 ## License
 
 © 2026 Lezard. All rights reserved.
