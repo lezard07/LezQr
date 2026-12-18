@@ -60,9 +60,7 @@ LezQr serves the page and audio over your local network. It has no account or cl
 
 ## Preview
 
-<img width="434" height="649" alt="image" src="https://github.com/user-attachments/assets/afaddee1-d0d5-4b92-a5cc-2bd4ae2dec00" />
-
-<img width="434" height="649" alt="image" src="https://github.com/user-attachments/assets/2046bb59-328f-4c44-9873-7d964bbd8d45" />
+<img width="434" height="649" alt="image" src="https://github.com/user-attachments/assets/afaddee1-d0d5-4b92-a5cc-2bd4ae2dec00" /> <img width="434" height="649" alt="image" src="https://github.com/user-attachments/assets/2046bb59-328f-4c44-9873-7d964bbd8d45" />
 
 ## License
 
